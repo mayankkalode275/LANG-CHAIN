@@ -1,0 +1,49 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/env
+!**/env/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+**/venv/
+**/.venv/
+**/env/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and tool runtime settings
+.vscode/
+.idea/
+.github/modernize/
+**/.github/modernize/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local vector stores / caches (if generated)
+chroma_db/
+**/chroma_db/
+*.sqlite3
