@@ -13,7 +13,6 @@ A curated collection of **9 hands-on LangChain projects** and companion Jupyter 
 ![FAISS](https://img.shields.io/badge/FAISS-Similarity%20Search-00599C?style=flat-square)
 ![DuckDuckGo](https://img.shields.io/badge/DuckDuckGo-Search%20Tool-DE5833?style=flat-square&logo=duckduckgo&logoColor=white)
 
-> **Note:** All API keys have been removed from tracked files and replaced with environment variable loading or safe placeholders. Configure your own local `.env` files before running any project.
 
 ---
 
