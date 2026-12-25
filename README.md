@@ -446,12 +446,7 @@ Possible enhancements for future iterations:
 
 ## Author and Acknowledgements
 
-- **Author:** *Your Name*
-- **GitHub:** [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- **LinkedIn:** [https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE)
+- **Author:** *Mayank kalode*
+- **GitHub:** *https://github.com/mayankkalode275*
+- **LinkedIn:** *https://www.linkedin.com/in/mayank-kalode*
 
-### Acknowledgements
-
-- [LangChain](https://www.langchain.com/) documentation and open-source ecosystem
-- [Streamlit](https://streamlit.io/) for rapid Python web app prototyping
-- [Google Gemini](https://ai.google.dev/), [OpenAI](https://openai.com/), [Hugging Face](https://huggingface.co/), [Pinecone](https://www.pinecone.io/), [FAISS](https://github.com/facebookresearch/faiss), and [DuckDuckGo](https://duckduckgo.com/)
