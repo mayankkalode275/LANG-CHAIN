@@ -1,8 +1,8 @@
-# LangChain Projects (Projects 1–9)
+# LangChain Projects (Projects 1–16)
 
-A curated collection of **9 hands-on LangChain projects** and companion Jupyter notebooks exploring modern LLM application development — progressing from basic question answering and chat models to embeddings, vector databases, few-shot prompting, conversational memory, RAG workflows, DataFrame agents, web search chains, and website support chatbots.
+A curated collection of **16 hands-on LangChain projects** and companion Jupyter notebooks exploring modern LLM application development — progressing from basic question answering and chat models to embeddings, vector databases, few-shot prompting, conversational memory, RAG workflows, DataFrame agents, web search chains, website support chatbots, ticket classification, resume screening, local quantized LLaMA 2 inference, invoice extraction, text-to-SQL pipelines, call summarization with Whisper + Zapier, and automated Python code review.
 
-![Projects](https://img.shields.io/badge/Projects-9-2ea44f?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-16-2ea44f?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-LCEL%20%26%20Chains-1C3C3C?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20Apps-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
@@ -43,6 +43,7 @@ This repository documents my practical journey learning **LangChain** and buildi
 3. **State & Memory (Project 5):** Maintaining coherent multi-turn conversations with summary memory.
 4. **Data Ingestion & Retrieval (Project 6):** Loading PDFs and text files, chunking documents, indexing embeddings into Pinecone and Chroma, and structuring LLM outputs as JSON.
 5. **Agents, LCEL & External Tools (Projects 7–9):** Querying CSV datasets with a Pandas DataFrame agent, chaining DuckDuckGo search into content generation with LCEL, and building a sitemap-powered website support retriever with Pinecone and Hugging Face embeddings.
+6. **Applied AI Systems & Local LLMs (Projects 10–16):** Building multi-page ticket classification (Pinecone RAG + SVM), metadata-filtered resume screening, offline CPU email generation with quantized LLaMA 2 (`CTransformers`), batch PDF invoice extraction, TinyLlama text-to-SQL notebooks, Whisper + Zapier NLA call summary alerts, and Gemini-powered Python code review.
 
 Two supplementary learning folders (`PROJECT 3 SUB` inside `PROJECT 03/` and `PROJECT 6 SUB DATA CONNECTION` inside `PROJECT 06/`) are also preserved because they contain standalone notebooks and sample data supporting Projects 3 and 6.
 
@@ -61,6 +62,13 @@ Two supplementary learning folders (`PROJECT 3 SUB` inside `PROJECT 03/` and `PR
 | 7 | [CSV Data Analysis App](./PROJECT%2007/) | Interactive CSV uploader allowing natural-language analysis over tabular data (includes `employees.csv`). | Python, Streamlit, LangChain Experimental, Pandas, Google Gemini | `create_pandas_dataframe_agent`, parsing error handling, generic & utility chains |
 | 8 | [YouTube Script Writing Tool](./PROJECT%2008/) | Generates a YouTube video title and duration-aware script grounded in live DuckDuckGo search results. | Python, Streamlit, LangChain Core/Community, Google Gemini, DuckDuckGo | LCEL pipe syntax (`\|`), `StrOutputParser`, `DuckDuckGoSearchRun`, sequential generation |
 | 9 | [Website Support Chatbot](./PROJECT%2009/) | Indexes website sitemap content into Pinecone using Hugging Face embeddings for semantic Q&A retrieval. | Python, Streamlit, LangChain, Hugging Face, Pinecone, BeautifulSoup/lxml | `SitemapLoader`, chunking, serverless Pinecone index, semantic document retrieval |
+| 10 | [Automatic Ticket Classification Tool](./PROJECT%2010/) | Multi-page support app combining Pinecone RAG Q&A with a trained SVM ticket classifier (HR, IT, Transportation). | Python, Streamlit, LangChain, OpenAI, Pinecone, Hugging Face, scikit-learn, `joblib` | Multi-page Streamlit app, RAG QA chain, SVM classification (`modelsvm.pk1`) |
+| 11 | [Resume Screening Assistance App](./PROJECT%2011/) | Ranks uploaded PDF resumes against a job description in Pinecone and summarizes top matches with Gemini. | Python, Streamlit, LangChain, Google Gemini, Pinecone, Hugging Face, `pypdf` | Metadata-filtered vector search (`unique_id`), LCEL summarization |
+| 12 | [Email Generator App (Local LLaMA 2)](./PROJECT%2012/) | Offline email drafting app running quantized LLaMA 2 7B Chat GGML locally on CPU. | Python, Streamlit, LangChain, `CTransformers` | Local quantized LLM inference, `PromptTemplate` (model `.bin` excluded from Git) |
+| 13 | [Invoice Extraction Bot](./PROJECT%2013/) | Extracts structured fields from multiple PDF invoices and exports them as a downloadable CSV. | Python, Streamlit, LangChain, OpenAI, `pypdf`, Pandas, Replicate (optional example) | Structured data extraction, multi-PDF batch processing, CSV export |
+| 14 | [Text-to-SQL Query Helper Tool](./PROJECT%2014/) | Notebook converting natural-language questions into SQL snippets with TinyLlama. | Python, Jupyter, LangChain, Hugging Face Transformers, PyTorch, `accelerate` | `HuggingFacePipeline`, `PromptTemplate`, `LLMChain` |
+| 15 | [Customer Care Call Summary Alert](./PROJECT%2015/) | Transcribes `.mp3` call recordings with Whisper and sends email summaries via Zapier NLA. | Python, Streamlit, LangChain, OpenAI Whisper, OpenAI, Zapier NLA | Speech-to-text transcription, ReAct agent (`zero-shot-react-description`), Zapier toolkit |
+| 16 | [Code Review Analyst App](./PROJECT%2016/) | Reviews uploaded Python files line-by-line with Gemini and provides a downloadable `.txt` report. | Python, Streamlit, LangChain Core, Google Gemini | `SystemMessage`/`HumanMessage`, downloadable review export |
 
 ---
 
@@ -70,10 +78,10 @@ Two supplementary learning folders (`PROJECT 3 SUB` inside `PROJECT 03/` and `PR
 |---|---|
 | **Language** | Python 3.10+ |
 | **LLM Frameworks & UI** | LangChain (`langchain`, `langchain-core`, `langchain-community`, `langchain-classic`, `langchain-experimental`, `langchain-text-splitters`), Streamlit, `streamlit-chat`, Jupyter Notebook |
-| **LLM Providers** | Google Gemini (`langchain-google-genai`), OpenAI (`langchain-openai`, `openai`), Hugging Face (`langchain-huggingface`, `sentence-transformers`) |
+| **LLM Providers & Local Models** | Google Gemini (`langchain-google-genai`), OpenAI (`langchain-openai`, `openai`), Hugging Face (`langchain-huggingface`, `transformers`, `sentence-transformers`, `accelerate`, `torch`), Local GGML (`ctransformers`), Replicate (`replicate`, optional commented example in Project 13) |
 | **Vector Databases & Search** | Pinecone (`pinecone`, `langchain-pinecone`), FAISS (`faiss-cpu`), Chroma (`langchain-chroma` in `PROJECT 06/PROJECT 6 SUB DATA CONNECTION`) |
-| **External Tools** | DuckDuckGo Search (`duckduckgo-search`, `DuckDuckGoSearchRun`) |
-| **Data & Document Processing** | Pandas, `pypdf`, `python-dotenv`, `tiktoken`, `tabulate`, `beautifulsoup4`, `lxml`, `nest-asyncio` |
+| **External Tools & Speech** | DuckDuckGo Search (`duckduckgo-search`, `DuckDuckGoSearchRun`), Zapier NLA (`ZapierNLAWrapper`, `ZapierToolkit`), OpenAI Whisper (`openai-whisper`, `ffmpeg-python`) |
+| **ML, Data & Document Processing** | scikit-learn, `joblib`, Pandas, `pypdf`, `python-dotenv`, `tiktoken`, `tabulate`, `beautifulsoup4`, `lxml`, `nest-asyncio` |
 
 ---
 
@@ -87,8 +95,11 @@ Two supplementary learning folders (`PROJECT 3 SUB` inside `PROJECT 03/` and `PR
 - **Document Loading & Splitting:** Ingesting CSVs (`CSVLoader`), PDFs (`PyPDFDirectoryLoader`), plain text (`TextLoader`), and website sitemaps (`SitemapLoader`), then chunking with `RecursiveCharacterTextSplitter` and `CharacterTextSplitter`.
 - **Embeddings & Vector Stores:** Encoding text into dense vectors using `OpenAIEmbeddings` and `HuggingFaceEmbeddings` (`all-MiniLM-L6-v2`, 384 dimensions) and querying with FAISS, Chroma, and Pinecone serverless indexes.
 - **Retrieval & QA Pipelines:** Fetching top-$k$ similar chunks and feeding them into QA chains and structured output parsers (JSON extraction).
-- **Agents & External Tools:** Using `create_pandas_dataframe_agent` to inspect uploaded CSV files and `DuckDuckGoSearchRun` to ground script generation with live web search results.
-- **Interactive App Development:** Building clean web interfaces with Streamlit widgets, session state, resource caching, file uploaders, and sidebars.
+- **Agents & External Tools:** Using `create_pandas_dataframe_agent` to inspect uploaded CSV files, `DuckDuckGoSearchRun` to ground script generation with live web search results, and a `zero-shot-react-description` ReAct agent with `ZapierToolkit` to send email alerts.
+- **Hybrid ML + RAG & Metadata Filtering:** Combining Pinecone semantic retrieval with a trained scikit-learn SVM classifier (`modelsvm.pk1`) in Project 10, and isolating multi-user uploads with metadata filters (`unique_id`) in Project 11.
+- **Local Quantized Inference & Open-Source Pipelines:** Running LLaMA 2 7B Chat GGML locally on CPU via `CTransformers` (Project 12) and wrapping `TinyLlama/TinyLlama-1.1B-Chat-v1.0` inside `HuggingFacePipeline` (Project 14).
+- **Audio Transcription & Structured Extraction:** Transcribing `.mp3` recordings with OpenAI Whisper (Project 15), batch-extracting invoice fields to CSV (Project 13), and exporting downloadable Python code review reports (Project 16).
+- **Interactive App Development:** Building single-page and multi-page web interfaces with Streamlit widgets, tabs, session state, resource caching, file uploaders, and sidebars.
 
 ---
 
@@ -188,15 +199,87 @@ LANG CHAIN PROJECTS/
 │       └── utils.py
 │
 ├── PROJECT 10/
+│   ├── README.md
+│   └── Automatic Ticket Classification Tool/
+│       ├── .env.example
+│       ├── app.py
+│       ├── modelsvm.pk1
+│       ├── requirements.txt
+│       ├── Tickets.csv
+│       ├── user_utils.py
+│       ├── Documents/
+│       │   ├── HR Policy Manual.docx
+│       │   ├── HR Policy Manual.pdf
+│       │   ├── IT Department Policy Manual.docx
+│       │   ├── IT Department Policy Manual.pdf
+│       │   ├── Tranportation Policy Manual.docx
+│       │   └── Tranportation Policy Manual.pdf
+│       └── pages/
+│           ├── admin_utils.py
+│           ├── Create_ML_Model.py
+│           ├── Load_Data_Store.py
+│           └── Pending_tickets.py
+│
 ├── PROJECT 11/
+│   ├── README.md
+│   └── Resume Screening  Assistance Project - Source Code - Final/
+│       ├── .env.example
+│       ├── app.py
+│       ├── requirements.txt
+│       ├── utils.py
+│       └── Docs/
+│           ├── embedded-software-engineer-resume-example.pdf
+│           ├── java-programmer-resume-example.pdf
+│           ├── principal-software-engineer-resume-example.pdf
+│           ├── python-developer-resume-example.pdf
+│           ├── security-engineer-resume-example.pdf
+│           ├── senior-programmer-resume-example.pdf
+│           └── software-engineer-iii-front-end-resume-example.pdf
+│
 ├── PROJECT 12/
+│   ├── README.md
+│   └── Email Generator App - Source Code/
+│       ├── app.py
+│       └── requirements.txt
+│
 ├── PROJECT 13/
+│   ├── README.md
+│   └── Project 13 - Invoice Extraction Bot - Source Code/
+│       ├── .env.example
+│       ├── app.py
+│       ├── requirements.txt
+│       ├── utils.py
+│       └── Invoice/
+│           ├── invoice_1001329.pdf
+│           ├── invoice_2001321.pdf
+│           └── invoice_3452334.pdf
+│
 ├── PROJECT 14/
+│   ├── .env.example
+│   ├── README.md
+│   └── Text_To_SQL_Query_Helper_Tool.ipynb
+│
 ├── PROJECT 15/
+│   ├── README.md
+│   └── Customer Care Call Summary Alert - Source Code/
+│       ├── .env.example
+│       ├── app.py
+│       ├── requirements.txt
+│       ├── utils.py
+│       └── Call Recordings/
+│           ├── Call Recording 1.mp3
+│           └── Call Recording 2.mp3
+│
 └── PROJECT 16/
+    ├── README.md
+    └── Code Review Analyst App - Source Code/
+        ├── .env.example
+        ├── app.py
+        ├── code.py
+        └── requirements.txt
 ```
 
-> Local secret files (`.env`, `PROJECT 02/.../env`), `__pycache__/`, and editor/runtime metadata are excluded by `.gitignore` and are not committed to Git.
+> Local secret files (`.env` in Projects 01, 03, 04, 07, 10, 11, 13, 16; `PROJECT 02/.../env`), large local model binaries (`PROJECT 12/.../llama-2-7b-chat.ggmlv3.q8_0.bin`), `__pycache__/`, and editor/runtime metadata are excluded by `.gitignore` and are not committed to Git.
 
 ---
 
@@ -251,9 +334,12 @@ For projects that load credentials via `python-dotenv`, create a local `.env` fi
 
 ```env
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+GOOGLE_API_KEY=YOUR_GOOGLE_API_KEY_HERE
 OPENAI_API_KEY=YOUR_OPENAI_API_KEY_HERE
 HUGGINGFACEHUB_API_TOKEN=YOUR_HUGGINGFACEHUB_API_TOKEN_HERE
 PINECONE_API_KEY=YOUR_PINECONE_API_KEY_HERE
+REPLICATE_API_TOKEN=YOUR_REPLICATE_API_TOKEN_HERE
+ZAPIER_NLA_API_KEY=YOUR_ZAPIER_NLA_API_KEY_HERE
 ```
 
 Only set the keys required by the project you are running:
@@ -269,6 +355,13 @@ Only set the keys required by the project you are running:
 | Project 7 | `GOOGLE_API_KEY` / Gemini API key | `.env` file |
 | Project 8 | Gemini API key | Entered in Streamlit sidebar (`type="password"`) |
 | Project 9 | Hugging Face token & Pinecone API key | Entered in Streamlit sidebar (`type="password"`) |
+| Project 10 | `OPENAI_API_KEY`, `PINECONE_API_KEY` | `.env` file |
+| Project 11 | `GOOGLE_API_KEY` (or `GEMINI_API_KEY`), `PINECONE_API_KEY`, `HUGGINGFACEHUB_API_TOKEN` | `.env` file |
+| Project 12 | None (runs local LLaMA 2 GGML model) | Local `.bin` model file placed in app directory |
+| Project 13 | `OPENAI_API_KEY` (`REPLICATE_API_TOKEN` optional for commented LLaMA 2 example) | `.env` file |
+| Project 14 | `HUGGINGFACEHUB_API_TOKEN` | Environment variable (`os.getenv(...)`) |
+| Project 15 | `OPENAI_API_KEY`, `ZAPIER_NLA_API_KEY` | `.env` file |
+| Project 16 | `GOOGLE_API_KEY` (or `GEMINI_API_KEY`) | `.env` file |
 
 > **Never commit real `.env` files or API keys to Git.**
 
@@ -313,6 +406,34 @@ streamlit run app.py
 
 # Project 9 — Website Support Chatbot
 cd "PROJECT 09/Support Chat Bot For Your Website -  Project 9"
+streamlit run app.py
+
+# Project 10 — Automatic Ticket Classification Tool
+cd "PROJECT 10/Automatic Ticket Classification Tool"
+streamlit run app.py
+
+# Project 11 — Resume Screening Assistance App
+cd "PROJECT 11/Resume Screening  Assistance Project - Source Code - Final"
+streamlit run app.py
+
+# Project 12 — Email Generator App (Local LLaMA 2)
+cd "PROJECT 12/Email Generator App - Source Code"
+streamlit run app.py
+
+# Project 13 — Invoice Extraction Bot
+cd "PROJECT 13/Project 13 - Invoice Extraction Bot - Source Code"
+streamlit run app.py
+
+# Project 14 — Text-to-SQL Query Helper Tool (Jupyter Notebook)
+cd "PROJECT 14"
+jupyter notebook Text_To_SQL_Query_Helper_Tool.ipynb
+
+# Project 15 — Customer Care Call Summary Alert
+cd "PROJECT 15/Customer Care Call Summary Alert - Source Code"
+streamlit run app.py
+
+# Project 16 — Code Review Analyst App
+cd "PROJECT 16/Code Review Analyst App - Source Code"
 streamlit run app.py
 ```
 
@@ -409,33 +530,82 @@ streamlit run app.py
 
 ![Support Chatbot for Website Diagram](./PROJECT%2009/Support%20Chat%20Bot%20For%20Your%20Website%20-%20%20Project%209/Support%20Chat%20Bot%20For%20Website.PNG)
 
----
+### Project 10 — Automatic Ticket Classification Tool
 
-## Additional Projects (Projects 10–16)
+- **Folder:** [`PROJECT 10/`](./PROJECT%2010/) | [Project README](./PROJECT%2010/README.md)
+- **Objective:** Answer user support queries via policy-document RAG and classify submitted tickets into departments (**HR**, **IT**, **Transportation**).
+- **Problem it solves:** Automates both self-service policy Q&A and ticket triage using a single multi-page Streamlit app.
+- **Main features:** Main Q&A and ticket routing UI (`app.py`), PDF-to-Pinecone loader (`pages/Load_Data_Store.py`), SVM training/evaluation/saving tabs (`pages/Create_ML_Model.py`), and department ticket queue tabs (`pages/Pending_tickets.py`).
+- **Technologies:** Python, Streamlit, LangChain, OpenAI, Pinecone, Hugging Face (`all-MiniLM-L6-v2`), scikit-learn, `joblib`, Pandas, `pypdf`.
+- **How it works:** Retrieves matching chunks from the Pinecone `tickets` index to generate answers with OpenAI `load_qa_chain`, and predicts the ticket department using the saved SVM classifier (`modelsvm.pk1`, trained on `Tickets.csv`).
+- **Setup note:** `requirements.txt` does not list `langchain-pinecone`; install it if running in a fresh environment.
 
-| No. | Project Name | Description | Technologies | Key Concepts |
-|---|---|---|---|---|
-| 10 | [Automatic Ticket Classification Tool](./PROJECT%2010/) | Multi-page support app combining Pinecone RAG Q&A with a trained SVM ticket classifier (HR, IT, Transportation). | Python, Streamlit, LangChain, OpenAI, Pinecone, Hugging Face, scikit-learn | Multi-page Streamlit app, RAG QA chain, SVM classification (`modelsvm.pk1`) |
-| 11 | [Resume Screening Assistance App](./PROJECT%2011/) | Ranks uploaded PDF resumes against a job description in Pinecone and summarizes top matches with Gemini. | Python, Streamlit, LangChain, Google Gemini, Pinecone, Hugging Face, `pypdf` | Metadata-filtered vector search (`unique_id`), LCEL summarization |
-| 12 | [Email Generator App (Local LLaMA 2)](./PROJECT%2012/) | Offline email drafting app running quantized LLaMA 2 7B Chat GGML locally on CPU. | Python, Streamlit, LangChain, `CTransformers` | Local quantized LLM inference, `PromptTemplate` (model `.bin` excluded from Git) |
-| 13 | [Invoice Extraction Bot](./PROJECT%2013/) | Extracts structured fields from multiple PDF invoices and exports them as a downloadable CSV. | Python, Streamlit, LangChain, OpenAI, `pypdf`, Pandas, Replicate (optional example) | Structured data extraction, multi-PDF batch processing, CSV export |
-| 14 | [Text-to-SQL Query Helper Tool](./PROJECT%2014/) | Notebook converting natural-language questions into SQL snippets with TinyLlama. | Python, Jupyter, LangChain, Hugging Face Transformers, PyTorch, `accelerate` | `HuggingFacePipeline`, `PromptTemplate`, `LLMChain` |
-| 15 | [Customer Care Call Summary Alert](./PROJECT%2015/) | Transcribes `.mp3` call recordings with Whisper and sends email summaries via Zapier NLA. | Python, Streamlit, LangChain, OpenAI Whisper, OpenAI, Zapier NLA | Speech-to-text transcription, ReAct agent (`zero-shot-react-description`), Zapier toolkit |
-| 16 | [Code Review Analyst App](./PROJECT%2016/) | Reviews uploaded Python files line-by-line with Gemini and provides a downloadable `.txt` report. | Python, Streamlit, LangChain Core, Google Gemini | `SystemMessage`/`HumanMessage`, downloadable review export |
+### Project 11 — Resume Screening Assistance App
+
+- **Folder:** [`PROJECT 11/`](./PROJECT%2011/) | [Project README](./PROJECT%2011/README.md)
+- **Objective:** Rank uploaded PDF resumes against a job description and summarize the top candidates.
+- **Problem it solves:** Speeds up initial resume screening by combining semantic vector similarity with concise LLM summaries.
+- **Main features:** Multi-PDF upload (7 sample resumes in `Docs/`), per-session metadata isolation (`unique_id`), automatic 384-dim Pinecone serverless index creation (`proj12`), match score display, and expandable Gemini summaries.
+- **Technologies:** Python, Streamlit, `langchain-core`, `langchain-google-genai`, `langchain-huggingface`, `langchain-pinecone`, `pinecone`, `pypdf`, `sentence-transformers`.
+- **How it works:** Extracts text from uploaded PDFs, embeds with `all-MiniLM-L6-v2`, indexes into Pinecone, filters similarity search by `unique_id`, and summarizes each matched resume with `ChatGoogleGenerativeAI` (`gemini-3.5-flash-lite`) via LCEL (`prompt | llm | StrOutputParser()`).
+
+### Project 12 — Email Generator App (Local LLaMA 2)
+
+- **Folder:** [`PROJECT 12/`](./PROJECT%2012/) | [Project README](./PROJECT%2012/README.md)
+- **Objective:** Draft emails locally on CPU without calling paid cloud LLM APIs.
+- **Problem it solves:** Demonstrates offline/private text generation using a quantized open-source model.
+- **Main features:** Topic input, sender and recipient names, and writing style selector (`Formal`, `Appreciating`, `Not Satisfied`, `Neutral`).
+- **Technologies:** Python, Streamlit, `langchain-core`, `langchain-community`, `CTransformers`.
+- **How it works:** Formats inputs into a `PromptTemplate` and runs inference against `TheBloke/Llama-2-7B-Chat-GGML` (`llama-2-7b-chat.ggmlv3.q8_0.bin`).
+- **Setup note:** The 6.83 GB `.bin` model binary is excluded from Git via `.gitignore`; download/place it inside `Email Generator App - Source Code/` before running offline (see [Project 12 README](./PROJECT%2012/README.md)).
+
+### Project 13 — Invoice Extraction Bot
+
+- **Folder:** [`PROJECT 13/`](./PROJECT%2013/) | [Project README](./PROJECT%2013/README.md)
+- **Objective:** Extract structured fields from multiple PDF invoices and export them as a downloadable CSV.
+- **Problem it solves:** Automates manual data entry across batches of PDF invoices (3 sample PDFs in `Invoice/`).
+- **Main features:** Multi-PDF upload, LLM-based structured field extraction (`Invoice no.`, `Description`, `Quantity`, `Date`, `Unit price`, `Amount`, `Total`, `Email`, `Phone number`, `Address`), DataFrame preview, and CSV download (`benchmark-tools.csv`).
+- **Technologies:** Python, Streamlit, LangChain, OpenAI, `pypdf`, Pandas, Replicate (optional commented example).
+- **Setup note:** `requirements.txt` does not list `pandas`; install it if running in a fresh environment.
+
+### Project 14 — Text-to-SQL Query Helper Tool
+
+- **Folder:** [`PROJECT 14/`](./PROJECT%2014/) | [Project README](./PROJECT%2014/README.md)
+- **Objective:** Translate plain-English requests into SQL query snippets inside a Jupyter Notebook.
+- **Problem it solves:** Shows how to run a compact open-source Hugging Face causal LM inside LangChain for code/query generation.
+- **Main features:** Environment-based Hugging Face Hub login (`HUGGINGFACEHUB_API_TOKEN`), `transformers.pipeline` setup (`TinyLlama/TinyLlama-1.1B-Chat-v1.0`), `HuggingFacePipeline` wrapper, `PromptTemplate`, and `LLMChain`.
+- **Technologies:** Python, Jupyter Notebook, LangChain, `langchain-huggingface`, `transformers`, `torch`, `accelerate`, `huggingface-hub`.
+
+### Project 15 — Customer Care Call Summary Alert
+
+- **Folder:** [`PROJECT 15/`](./PROJECT%2015/) | [Project README](./PROJECT%2015/README.md)
+- **Objective:** Transcribe uploaded `.mp3` customer support recordings and trigger email summaries via Gmail.
+- **Problem it solves:** Connects speech-to-text transcription with agentic workflow automation.
+- **Main features:** Multi-file `.mp3` upload (2 sample recordings in `Call Recordings/`), Whisper `base` model transcription, and a `zero-shot-react-description` ReAct agent using `ZapierToolkit` / `ZapierNLAWrapper`.
+- **Technologies:** Python, Streamlit, LangChain, `openai-whisper`, `ffmpeg-python`, OpenAI, Zapier NLA, `python-dotenv`.
+- **Setup note:** Install `python-dotenv` alongside `requirements.txt` and ensure `ffmpeg` is available on your system for Whisper.
+
+### Project 16 — Code Review Analyst App
+
+- **Folder:** [`PROJECT 16/`](./PROJECT%2016/) | [Project README](./PROJECT%2016/README.md)
+- **Objective:** Upload a Python `.py` file and receive line-by-line review suggestions as Markdown and a downloadable `.txt` report.
+- **Problem it solves:** Demonstrates using chat message roles (`SystemMessage` / `HumanMessage`) for automated developer code reviews.
+- **Main features:** `.py` file uploader (sample `code.py` included), Gemini review generation (`gemini-3.5-flash-lite`, `temperature=0.3`), Markdown output, and timestamped `.txt` download link.
+- **Technologies:** Python, Streamlit, `langchain-core`, `langchain-google-genai`, `python-dotenv`.
 
 ---
 
 ## Learning Outcomes
 
-Across these nine projects and companion notebooks, this repository demonstrates practical hands-on experience with:
+Across these **16 projects** and companion notebooks, this repository demonstrates practical hands-on experience with:
 
-- Integrating multiple LLM providers (Google Gemini, OpenAI, Hugging Face) behind a consistent LangChain interface.
+- Integrating multiple LLM providers (Google Gemini, OpenAI, Hugging Face) and local quantized models (`CTransformers`) behind a consistent LangChain interface.
 - Designing effective system prompts, parameterized templates, and few-shot dynamic example selection.
 - Managing stateful chat history and summarization-based memory in Streamlit applications.
-- Implementing document ingestion pipelines for CSV, PDF, text, and XML sitemap sources.
-- Building semantic search and retrieval workflows using FAISS, Chroma, and Pinecone vector databases.
-- Using LCEL pipelines, output parsers, agents, and external search tools in end-to-end prototypes.
-- Handling secrets securely with environment variables and `.gitignore` hygiene.
+- Implementing document ingestion pipelines for CSV, PDF, text, audio (`.mp3`), and XML sitemap sources.
+- Building semantic search, metadata-filtered retrieval, and hybrid ML + RAG workflows using FAISS, Chroma, Pinecone, and scikit-learn.
+- Using LCEL pipelines, output parsers, DataFrame agents, external search tools, Whisper transcription, and Zapier NLA ReAct agents in end-to-end prototypes.
+- Handling secrets securely with environment variables, `.env.example` templates, and `.gitignore` hygiene.
 
 ---
 
