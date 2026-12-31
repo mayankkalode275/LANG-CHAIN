@@ -13,7 +13,6 @@ A curated collection of **9 hands-on LangChain projects** and companion Jupyter 
 ![FAISS](https://img.shields.io/badge/FAISS-Similarity%20Search-00599C?style=flat-square)
 ![DuckDuckGo](https://img.shields.io/badge/DuckDuckGo-Search%20Tool-DE5833?style=flat-square&logo=duckduckgo&logoColor=white)
 
-> **Note:** All API keys have been removed from tracked files and replaced with environment variable loading or safe placeholders. Configure your own local `.env` files before running any project.
 
 ---
 
@@ -460,12 +459,7 @@ Possible enhancements for future iterations:
 
 ## Author and Acknowledgements
 
-- **Author:** *Your Name*
-- **GitHub:** [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- **LinkedIn:** [https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE)
+- **Author:** *Mayank kalode*
+- **GitHub:** *https://github.com/mayankkalode275*
+- **LinkedIn:** *https://www.linkedin.com/in/mayank-kalode*
 
-### Acknowledgements
-
-- [LangChain](https://www.langchain.com/) documentation and open-source ecosystem
-- [Streamlit](https://streamlit.io/) for rapid Python web app prototyping
-- [Google Gemini](https://ai.google.dev/), [OpenAI](https://openai.com/), [Hugging Face](https://huggingface.co/), [Pinecone](https://www.pinecone.io/), [FAISS](https://github.com/facebookresearch/faiss), and [DuckDuckGo](https://duckduckgo.com/)
