@@ -406,6 +406,20 @@ streamlit run app.py
 
 ---
 
+## Additional Projects (Projects 10–16)
+
+| No. | Project Name | Description | Technologies | Key Concepts |
+|---|---|---|---|---|
+| 10 | [Automatic Ticket Classification Tool](./PROJECT%2010/) | Multi-page support app combining Pinecone RAG Q&A with a trained SVM ticket classifier (HR, IT, Transportation). | Python, Streamlit, LangChain, OpenAI, Pinecone, Hugging Face, scikit-learn | Multi-page Streamlit app, RAG QA chain, SVM classification (`modelsvm.pk1`) |
+| 11 | [Resume Screening Assistance App](./PROJECT%2011/) | Ranks uploaded PDF resumes against a job description in Pinecone and summarizes top matches with Gemini. | Python, Streamlit, LangChain, Google Gemini, Pinecone, Hugging Face, `pypdf` | Metadata-filtered vector search (`unique_id`), LCEL summarization |
+| 12 | [Email Generator App (Local LLaMA 2)](./PROJECT%2012/) | Offline email drafting app running quantized LLaMA 2 7B Chat GGML locally on CPU. | Python, Streamlit, LangChain, `CTransformers` | Local quantized LLM inference, `PromptTemplate` (model `.bin` excluded from Git) |
+| 13 | [Invoice Extraction Bot](./PROJECT%2013/) | Extracts structured fields from multiple PDF invoices and exports them as a downloadable CSV. | Python, Streamlit, LangChain, OpenAI, `pypdf`, Pandas, Replicate (optional example) | Structured data extraction, multi-PDF batch processing, CSV export |
+| 14 | [Text-to-SQL Query Helper Tool](./PROJECT%2014/) | Notebook converting natural-language questions into SQL snippets with TinyLlama. | Python, Jupyter, LangChain, Hugging Face Transformers, PyTorch, `accelerate` | `HuggingFacePipeline`, `PromptTemplate`, `LLMChain` |
+| 15 | [Customer Care Call Summary Alert](./PROJECT%2015/) | Transcribes `.mp3` call recordings with Whisper and sends email summaries via Zapier NLA. | Python, Streamlit, LangChain, OpenAI Whisper, OpenAI, Zapier NLA | Speech-to-text transcription, ReAct agent (`zero-shot-react-description`), Zapier toolkit |
+| 16 | [Code Review Analyst App](./PROJECT%2016/) | Reviews uploaded Python files line-by-line with Gemini and provides a downloadable `.txt` report. | Python, Streamlit, LangChain Core, Google Gemini | `SystemMessage`/`HumanMessage`, downloadable review export |
+
+---
+
 ## Learning Outcomes
 
 Across these nine projects and companion notebooks, this repository demonstrates practical hands-on experience with:

@@ -1,8 +1,10 @@
 # Environment files and secrets
 .env
+*.env
 .env.*
 !.env.example
 **/.env
+**/*.env
 **/.env.*
 !**/.env.example
 **/env
@@ -19,10 +21,16 @@ env/
 # Python cache
 __pycache__/
 **/__pycache__/
+*.pyc
 *.py[cod]
 *$py.class
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
+
+# Local model binaries (large files)
+models/*.bin
+*.bin
+**/*.bin
 
 # Build and distribution
 build/
