@@ -11,7 +11,7 @@ A Jupyter Notebook pipeline that ingests PDF documents (`Docs/`), splits them in
 - `MCQ Creator App - Jupyter Notebook/Docs/Doc 2.pdf` — Sample PDF document 2.
 - `MCQ Creator App - Jupyter Notebook/mcq langchain.PNG` — Workflow diagram.
 
-See also `../PROJECT 6 SUB DATA CONNECTION/Data Connections - Python Code/` for a companion notebook (`Data Connections - Overview.ipynb` and `Sample.txt`) covering `TextLoader`, `CharacterTextSplitter`, Chroma, and retrievers.
+See also `./PROJECT 6 SUB DATA CONNECTION/Data Connections - Python Code/` for a companion notebook (`Data Connections - Overview.ipynb` and `Sample.txt`) covering `TextLoader`, `CharacterTextSplitter`, Chroma, and retrievers.
 
 ## Environment Variables
 

@@ -44,7 +44,7 @@ This repository documents my practical journey learning **LangChain** and buildi
 4. **Data Ingestion & Retrieval (Project 6):** Loading PDFs and text files, chunking documents, indexing embeddings into Pinecone and Chroma, and structuring LLM outputs as JSON.
 5. **Agents, LCEL & External Tools (Projects 7–9):** Querying CSV datasets with a Pandas DataFrame agent, chaining DuckDuckGo search into content generation with LCEL, and building a sitemap-powered website support retriever with Pinecone and Hugging Face embeddings.
 
-Two supplementary learning folders (`PROJECT 3 SUB` and `PROJECT 6 SUB DATA CONNECTION`) are also preserved alongside the main nine projects because they contain standalone notebooks and sample data supporting Projects 3 and 6.
+Two supplementary learning folders (`PROJECT 3 SUB` inside `PROJECT 03/` and `PROJECT 6 SUB DATA CONNECTION` inside `PROJECT 06/`) are also preserved because they contain standalone notebooks and sample data supporting Projects 3 and 6.
 
 ---
 
@@ -52,15 +52,15 @@ Two supplementary learning folders (`PROJECT 3 SUB` and `PROJECT 6 SUB DATA CONN
 
 | No. | Project Name | Description | Technologies | Key Concepts |
 |---|---|---|---|---|
-| 1 | [Simple Question Answering App](./PROJECT%201/) | Web app for single-turn Q&A powered by Google Gemini, with a companion LLM intro notebook. | Python, Streamlit, LangChain, Google Gemini, `python-dotenv` | LLM invocation, `@st.cache_resource`, `.env` configuration |
-| 2 | [Simple Conversational App](./PROJECT%202/) | Multi-turn Gemini chatbot with persistent session history and chat reset controls. | Python, Streamlit, LangChain Core, Google Gemini | `SystemMessage`, `HumanMessage`, `AIMessage`, chat state management |
-| 3 | [Similar Words Finder App](./PROJECT%203/) | Semantic word similarity search over a CSV vocabulary list (`myData.csv`), plus [embedding examples](./PROJECT%203%20SUB/). | Python, Streamlit, LangChain, OpenAI Embeddings, FAISS | Document loading (`CSVLoader`), vector embeddings, FAISS similarity search |
-| 4 | [Marketing Campaign App](./PROJECT%204/) | Generates persona-targeted marketing copy (sales copy, tweets, product descriptions) tailored to age groups. | Python, Streamlit, LangChain Core, Google Gemini | `PromptTemplate`, `FewShotPromptTemplate`, `LengthBasedExampleSelector` |
-| 5 | [ChatGPT Clone](./PROJECT%205/) | Conversational assistant with summarized memory and a sidebar option to inspect the conversation summary. | Python, Streamlit, `streamlit-chat`, LangChain Classic, Google Gemini | `ConversationChain`, `ConversationSummaryMemory`, buffer/window memory exploration |
-| 6 | [MCQ Creator App](./PROJECT%206/) | Notebook pipeline loading PDFs into Pinecone to answer questions and extract structured JSON MCQs, plus [data connections](./PROJECT%206%20SUB%20DATA%20CONNECTION/). | Python, Jupyter, LangChain, Hugging Face, Pinecone, OpenAI, Chroma (sub) | `PyPDFDirectoryLoader`, `RecursiveCharacterTextSplitter`, RAG QA chain, structured output parsing |
-| 7 | [CSV Data Analysis App](./PROJECT%207/) | Interactive CSV uploader allowing natural-language analysis over tabular data (includes `employees.csv`). | Python, Streamlit, LangChain Experimental, Pandas, Google Gemini | `create_pandas_dataframe_agent`, parsing error handling, generic & utility chains |
-| 8 | [YouTube Script Writing Tool](./PROJECT%208/) | Generates a YouTube video title and duration-aware script grounded in live DuckDuckGo search results. | Python, Streamlit, LangChain Core/Community, Google Gemini, DuckDuckGo | LCEL pipe syntax (`\|`), `StrOutputParser`, `DuckDuckGoSearchRun`, sequential generation |
-| 9 | [Website Support Chatbot](./PROJECT%209/) | Indexes website sitemap content into Pinecone using Hugging Face embeddings for semantic Q&A retrieval. | Python, Streamlit, LangChain, Hugging Face, Pinecone, BeautifulSoup/lxml | `SitemapLoader`, chunking, serverless Pinecone index, semantic document retrieval |
+| 1 | [Simple Question Answering App](./PROJECT%2001/) | Web app for single-turn Q&A powered by Google Gemini, with a companion LLM intro notebook. | Python, Streamlit, LangChain, Google Gemini, `python-dotenv` | LLM invocation, `@st.cache_resource`, `.env` configuration |
+| 2 | [Simple Conversational App](./PROJECT%2002/) | Multi-turn Gemini chatbot with persistent session history and chat reset controls. | Python, Streamlit, LangChain Core, Google Gemini | `SystemMessage`, `HumanMessage`, `AIMessage`, chat state management |
+| 3 | [Similar Words Finder App](./PROJECT%2003/) | Semantic word similarity search over a CSV vocabulary list (`myData.csv`), plus [embedding examples](./PROJECT%2003/PROJECT%203%20SUB/). | Python, Streamlit, LangChain, OpenAI Embeddings, FAISS | Document loading (`CSVLoader`), vector embeddings, FAISS similarity search |
+| 4 | [Marketing Campaign App](./PROJECT%2004/) | Generates persona-targeted marketing copy (sales copy, tweets, product descriptions) tailored to age groups. | Python, Streamlit, LangChain Core, Google Gemini | `PromptTemplate`, `FewShotPromptTemplate`, `LengthBasedExampleSelector` |
+| 5 | [ChatGPT Clone](./PROJECT%2005/) | Conversational assistant with summarized memory and a sidebar option to inspect the conversation summary. | Python, Streamlit, `streamlit-chat`, LangChain Classic, Google Gemini | `ConversationChain`, `ConversationSummaryMemory`, buffer/window memory exploration |
+| 6 | [MCQ Creator App](./PROJECT%2006/) | Notebook pipeline loading PDFs into Pinecone to answer questions and extract structured JSON MCQs, plus [data connections](./PROJECT%2006/PROJECT%206%20SUB%20DATA%20CONNECTION/). | Python, Jupyter, LangChain, Hugging Face, Pinecone, OpenAI, Chroma (sub) | `PyPDFDirectoryLoader`, `RecursiveCharacterTextSplitter`, RAG QA chain, structured output parsing |
+| 7 | [CSV Data Analysis App](./PROJECT%2007/) | Interactive CSV uploader allowing natural-language analysis over tabular data (includes `employees.csv`). | Python, Streamlit, LangChain Experimental, Pandas, Google Gemini | `create_pandas_dataframe_agent`, parsing error handling, generic & utility chains |
+| 8 | [YouTube Script Writing Tool](./PROJECT%2008/) | Generates a YouTube video title and duration-aware script grounded in live DuckDuckGo search results. | Python, Streamlit, LangChain Core/Community, Google Gemini, DuckDuckGo | LCEL pipe syntax (`\|`), `StrOutputParser`, `DuckDuckGoSearchRun`, sequential generation |
+| 9 | [Website Support Chatbot](./PROJECT%2009/) | Indexes website sitemap content into Pinecone using Hugging Face embeddings for semantic Q&A retrieval. | Python, Streamlit, LangChain, Hugging Face, Pinecone, BeautifulSoup/lxml | `SitemapLoader`, chunking, serverless Pinecone index, semantic document retrieval |
 
 ---
 
@@ -71,7 +71,7 @@ Two supplementary learning folders (`PROJECT 3 SUB` and `PROJECT 6 SUB DATA CONN
 | **Language** | Python 3.10+ |
 | **LLM Frameworks & UI** | LangChain (`langchain`, `langchain-core`, `langchain-community`, `langchain-classic`, `langchain-experimental`, `langchain-text-splitters`), Streamlit, `streamlit-chat`, Jupyter Notebook |
 | **LLM Providers** | Google Gemini (`langchain-google-genai`), OpenAI (`langchain-openai`, `openai`), Hugging Face (`langchain-huggingface`, `sentence-transformers`) |
-| **Vector Databases & Search** | Pinecone (`pinecone`, `langchain-pinecone`), FAISS (`faiss-cpu`), Chroma (`langchain-chroma` in `PROJECT 6 SUB DATA CONNECTION`) |
+| **Vector Databases & Search** | Pinecone (`pinecone`, `langchain-pinecone`), FAISS (`faiss-cpu`), Chroma (`langchain-chroma` in `PROJECT 06/PROJECT 6 SUB DATA CONNECTION`) |
 | **External Tools** | DuckDuckGo Search (`duckduckgo-search`, `DuckDuckGoSearchRun`) |
 | **Data & Document Processing** | Pandas, `pypdf`, `python-dotenv`, `tiktoken`, `tabulate`, `beautifulsoup4`, `lxml`, `nest-asyncio` |
 
@@ -100,7 +100,7 @@ LANG CHAIN PROJECTS/
 ├── .env.example
 ├── README.md
 │
-├── PROJECT 1/
+├── PROJECT 01/
 │   ├── README.md
 │   ├── LLM+Intro.ipynb
 │   └── Lets' Build Simple Question Answering Application Final/
@@ -109,7 +109,7 @@ LANG CHAIN PROJECTS/
 │       ├── README.md
 │       └── requirements.txt
 │
-├── PROJECT 2/
+├── PROJECT 02/
 │   ├── README.md
 │   ├── Chat Model Intro.ipynb
 │   └── Let's Build Simple Conversational Application/
@@ -118,50 +118,48 @@ LANG CHAIN PROJECTS/
 │       ├── README.md
 │       └── requirements.txt
 │
-├── PROJECT 3/
+├── PROJECT 03/
 │   ├── README.md
 │   ├── Text Embeddings Intro.ipynb
-│   └── Let's build Similar Words Finder Application/
-│       ├── .env.example
-│       ├── app.py
-│       ├── myData.csv
-│       └── requirements.txt
+│   ├── Let's build Similar Words Finder Application/
+│   │   ├── .env.example
+│   │   ├── app.py
+│   │   ├── myData.csv
+│   │   └── requirements.txt
+│   └── PROJECT 3 SUB/
+│       └── Embeddings Example using Python/
+│           ├── Data.xlsx
+│           ├── Text Embeddings Example.ipynb
+│           └── word_embeddings.csv
 │
-├── PROJECT 3 SUB/
-│   └── Embeddings Example using Python/
-│       ├── Data.xlsx
-│       ├── Text Embeddings Example.ipynb
-│       └── word_embeddings.csv
-│
-├── PROJECT 4/
+├── PROJECT 04/
 │   ├── README.md
 │   └── Marketing Campaign App - Project Source Code/
 │       ├── .env.example
 │       ├── app.py
 │       └── requirements.txt
 │
-├── PROJECT 5/
+├── PROJECT 05/
 │   ├── README.md
 │   ├── Memory+Module.ipynb
 │   └── ChatGPT Clone - Source Code/
 │       ├── app.py
 │       └── requirements.txt
 │
-├── PROJECT 6/
+├── PROJECT 06/
 │   ├── README.md
-│   └── MCQ Creator App - Jupyter Notebook/
-│       ├── Docs/
-│       │   ├── Doc 1.pdf
-│       │   └── Doc 2.pdf
-│       ├── MCQ Creator.ipynb
-│       └── mcq langchain.PNG
+│   ├── MCQ Creator App - Jupyter Notebook/
+│   │   ├── Docs/
+│   │   │   ├── Doc 1.pdf
+│   │   │   └── Doc 2.pdf
+│   │   ├── MCQ Creator.ipynb
+│   │   └── mcq langchain.PNG
+│   └── PROJECT 6 SUB DATA CONNECTION/
+│       └── Data Connections - Python Code/
+│           ├── Data Connections - Overview.ipynb
+│           └── Sample.txt
 │
-├── PROJECT 6 SUB DATA CONNECTION/
-│   └── Data Connections - Python Code/
-│       ├── Data Connections - Overview.ipynb
-│       └── Sample.txt
-│
-├── PROJECT 7/
+├── PROJECT 07/
 │   ├── README.md
 │   ├── Generic+Chains+Overview.ipynb
 │   ├── Utility+Chains+Overview.ipynb
@@ -172,7 +170,7 @@ LANG CHAIN PROJECTS/
 │       ├── requirements.txt
 │       └── utils.py
 │
-├── PROJECT 8/
+├── PROJECT 08/
 │   ├── README.md
 │   └── Youtube Script Writing Tool - Source Code/
 │       ├── app.py
@@ -180,17 +178,25 @@ LANG CHAIN PROJECTS/
 │       ├── utils.py
 │       └── Youtube.jpg
 │
-└── PROJECT 9/
-    ├── README.md
-    └── Support Chat Bot For Your Website -  Project 9/
-        ├── app.py
-        ├── constants.py
-        ├── requirements.txt
-        ├── Support Chat Bot For Website.PNG
-        └── utils.py
+├── PROJECT 09/
+│   ├── README.md
+│   └── Support Chat Bot For Your Website -  Project 9/
+│       ├── app.py
+│       ├── constants.py
+│       ├── requirements.txt
+│       ├── Support Chat Bot For Website.PNG
+│       └── utils.py
+│
+├── PROJECT 10/
+├── PROJECT 11/
+├── PROJECT 12/
+├── PROJECT 13/
+├── PROJECT 14/
+├── PROJECT 15/
+└── PROJECT 16/
 ```
 
-> Local secret files (`.env`, `PROJECT 2/.../env`), `__pycache__/`, and editor/runtime metadata are excluded by `.gitignore` and are not committed to Git.
+> Local secret files (`.env`, `PROJECT 02/.../env`), `__pycache__/`, and editor/runtime metadata are excluded by `.gitignore` and are not committed to Git.
 
 ---
 
@@ -206,7 +212,7 @@ LANG CHAIN PROJECTS/
 2. **Navigate into the project folder you want to run:**
 
    ```bash
-   cd "PROJECT 1/Lets' Build Simple Question Answering Application Final"
+   cd "PROJECT 01/Lets' Build Simple Question Answering Application Final"
    ```
 
 3. **Create a virtual environment:**
@@ -274,39 +280,39 @@ Run the commands below from the repository root (after activating your virtual e
 
 ```bash
 # Project 1 — Simple Question Answering App
-cd "PROJECT 1/Lets' Build Simple Question Answering Application Final"
+cd "PROJECT 01/Lets' Build Simple Question Answering Application Final"
 streamlit run app.py
 
 # Project 2 — Simple Conversational App (Gemini Chatbot)
-cd "PROJECT 2/Let's Build Simple Conversational Application"
+cd "PROJECT 02/Let's Build Simple Conversational Application"
 streamlit run app.py
 
 # Project 3 — Similar Words Finder App
-cd "PROJECT 3/Let's build Similar Words Finder Application"
+cd "PROJECT 03/Let's build Similar Words Finder Application"
 streamlit run app.py
 
 # Project 4 — Marketing Campaign App
-cd "PROJECT 4/Marketing Campaign App - Project Source Code"
+cd "PROJECT 04/Marketing Campaign App - Project Source Code"
 streamlit run app.py
 
 # Project 5 — ChatGPT Clone
-cd "PROJECT 5/ChatGPT Clone - Source Code"
+cd "PROJECT 05/ChatGPT Clone - Source Code"
 streamlit run app.py
 
 # Project 6 — MCQ Creator App (Jupyter Notebook)
-cd "PROJECT 6/MCQ Creator App - Jupyter Notebook"
+cd "PROJECT 06/MCQ Creator App - Jupyter Notebook"
 jupyter notebook "MCQ Creator.ipynb"
 
 # Project 7 — CSV Data Analysis App
-cd "PROJECT 7/CSV Data Analysis - Project 7"
+cd "PROJECT 07/CSV Data Analysis - Project 7"
 streamlit run app.py
 
 # Project 8 — YouTube Script Writing Tool
-cd "PROJECT 8/Youtube Script Writing Tool - Source Code"
+cd "PROJECT 08/Youtube Script Writing Tool - Source Code"
 streamlit run app.py
 
 # Project 9 — Website Support Chatbot
-cd "PROJECT 9/Support Chat Bot For Your Website -  Project 9"
+cd "PROJECT 09/Support Chat Bot For Your Website -  Project 9"
 streamlit run app.py
 ```
 
@@ -316,7 +322,7 @@ streamlit run app.py
 
 ### Project 1 — Simple Question Answering App
 
-- **Folder:** [`PROJECT 1/`](./PROJECT%201/) | [Project README](./PROJECT%201/README.md)
+- **Folder:** [`PROJECT 01/`](./PROJECT%2001/) | [Project README](./PROJECT%2001/README.md)
 - **Objective:** Provide a minimal Streamlit interface where users ask any question and receive a direct response from Google Gemini.
 - **Problem it solves:** Demonstrates the simplest end-to-end pattern for integrating an LLM into a web UI without managing raw REST requests.
 - **Main features:** Cached model initialization (`@st.cache_resource`), input validation, loading spinner, error handling, and `.env` loading.
@@ -326,7 +332,7 @@ streamlit run app.py
 
 ### Project 2 — Simple Conversational App (Gemini Chatbot)
 
-- **Folder:** [`PROJECT 2/`](./PROJECT%202/) | [Project README](./PROJECT%202/README.md)
+- **Folder:** [`PROJECT 02/`](./PROJECT%2002/) | [Project README](./PROJECT%2002/README.md)
 - **Objective:** Build a multi-turn chat assistant that remembers previous messages within the current session.
 - **Problem it solves:** Single-turn Q&A loses context on follow-up questions; this app maintains a structured message list across turns.
 - **Main features:** Chat-style UI (`st.chat_message` / `st.chat_input`), system prompt instructions, rollback on failed API call, response content normalization, and a sidebar **Clear Chat** button.
@@ -335,17 +341,17 @@ streamlit run app.py
 
 ### Project 3 — Similar Words Finder App
 
-- **Folder:** [`PROJECT 3/`](./PROJECT%203/) | [Project README](./PROJECT%203/README.md) | Supplementary: [`PROJECT 3 SUB/`](./PROJECT%203%20SUB/)
+- **Folder:** [`PROJECT 03/`](./PROJECT%2003/) | [Project README](./PROJECT%2003/README.md) | Supplementary: [`PROJECT 3 SUB/`](./PROJECT%2003/PROJECT%203%20SUB/)
 - **Objective:** Accept a user query and return the most semantically similar items from `myData.csv`.
 - **Problem it solves:** Keyword search misses conceptually related terms; embedding-based vector search captures semantic similarity.
 - **Main features:** CSV ingestion via `CSVLoader`, embedding generation with `OpenAIEmbeddings`, in-memory FAISS indexing, and top-match retrieval.
 - **Technologies:** Python, Streamlit, `langchain`, `langchain-openai`, `langchain-community`, `faiss-cpu`, `openai`, `tiktoken`, `python-dotenv`.
 - **How it works:** Loads words from `myData.csv`, embeds them into vectors, indexes them in FAISS, and runs `db.similarity_search(user_input)` when submitted.
-- **Supplementary materials:** `Text Embeddings Intro.ipynb` compares OpenAI and Hugging Face (`all-MiniLM-L6-v2`) embeddings. `PROJECT 3 SUB/Embeddings Example using Python/` demonstrates reading `Data.xlsx`, caching vectors in `word_embeddings.csv`, and computing cosine similarity.
+- **Supplementary materials:** `Text Embeddings Intro.ipynb` compares OpenAI and Hugging Face (`all-MiniLM-L6-v2`) embeddings. `PROJECT 03/PROJECT 3 SUB/Embeddings Example using Python/` demonstrates reading `Data.xlsx`, caching vectors in `word_embeddings.csv`, and computing cosine similarity.
 
 ### Project 4 — Marketing Campaign App
 
-- **Folder:** [`PROJECT 4/`](./PROJECT%204/) | [Project README](./PROJECT%204/README.md)
+- **Folder:** [`PROJECT 04/`](./PROJECT%2004/) | [Project README](./PROJECT%2004/README.md)
 - **Objective:** Generate tailored marketing copy adjusted to both a selected task and a target audience age group.
 - **Problem it solves:** Generic prompts produce inconsistent tone; few-shot prompting with dynamic example selection steers style reliably.
 - **Main features:** Task selector (`Write a sales copy`, `Create a tweet`, `Write a product description`), age-group persona selector (`Kid`, `Adult`, `senior Citizen`), word-limit slider, and length-based example selection.
@@ -355,7 +361,7 @@ streamlit run app.py
 
 ### Project 5 — ChatGPT Clone
 
-- **Folder:** [`PROJECT 5/`](./PROJECT%205/) | [Project README](./PROJECT%205/README.md)
+- **Folder:** [`PROJECT 05/`](./PROJECT%2005/) | [Project README](./PROJECT%2005/README.md)
 - **Objective:** Provide a ChatGPT-style interface using summarized conversation memory instead of replaying raw full history.
 - **Problem it solves:** Long chat histories grow token usage quickly; `ConversationSummaryMemory` condenses past turns into a running summary.
 - **Main features:** Sidebar password input for the API key, `streamlit-chat` message bubbles, form submission clearing, and a **Summarise the conversation** button displaying `memory.buffer`.
@@ -364,18 +370,18 @@ streamlit run app.py
 
 ### Project 6 — MCQ Creator App (Jupyter Notebook)
 
-- **Folder:** [`PROJECT 6/`](./PROJECT%206/) | [Project README](./PROJECT%206/README.md) | Supplementary: [`PROJECT 6 SUB DATA CONNECTION/`](./PROJECT%206%20SUB%20DATA%20CONNECTION/)
+- **Folder:** [`PROJECT 06/`](./PROJECT%2006/) | [Project README](./PROJECT%2006/README.md) | Supplementary: [`PROJECT 6 SUB DATA CONNECTION/`](./PROJECT%2006/PROJECT%206%20SUB%20DATA%20CONNECTION/)
 - **Objective:** Load PDF documents into a Pinecone vector store, retrieve relevant context, generate answers, and format multiple-choice questions as structured JSON.
 - **Problem it solves:** Automates creating quiz questions grounded in private reference PDFs (`Docs/Doc 1.pdf`, `Docs/Doc 2.pdf`).
 - **Main features:** Directory PDF loading, recursive chunking (`chunk_size=1000`, `chunk_overlap=20`), Hugging Face embeddings (`all-MiniLM-L6-v2`, 384 dimensions), Pinecone serverless indexing, QA chain retrieval, and regex/JSON output parsing.
 - **Technologies:** Python, Jupyter Notebook, LangChain, `pinecone`, `langchain-huggingface`, `langchain-openai`, `langchain-classic`, `pypdf`.
-- **Supplementary materials:** `PROJECT 6 SUB DATA CONNECTION/Data Connections - Python Code/` (`Data Connections - Overview.ipynb` and `Sample.txt`) demonstrates `TextLoader`, `CharacterTextSplitter`, Chroma vector storage, and retriever configuration (`search_kwargs`).
+- **Supplementary materials:** `PROJECT 06/PROJECT 6 SUB DATA CONNECTION/Data Connections - Python Code/` (`Data Connections - Overview.ipynb` and `Sample.txt`) demonstrates `TextLoader`, `CharacterTextSplitter`, Chroma vector storage, and retriever configuration (`search_kwargs`).
 
-![MCQ Creator Architecture](./PROJECT%206/MCQ%20Creator%20App%20-%20Jupyter%20Notebook/mcq%20langchain.PNG)
+![MCQ Creator Architecture](./PROJECT%2006/MCQ%20Creator%20App%20-%20Jupyter%20Notebook/mcq%20langchain.PNG)
 
 ### Project 7 — CSV Data Analysis App
 
-- **Folder:** [`PROJECT 7/`](./PROJECT%207/) | [Project README](./PROJECT%207/README.md)
+- **Folder:** [`PROJECT 07/`](./PROJECT%2007/) | [Project README](./PROJECT%2007/README.md)
 - **Objective:** Let users upload any CSV dataset (such as the included `employees.csv`) and ask analytical questions in plain English.
 - **Problem it solves:** Enables quick exploratory data analysis without writing manual Pandas queries.
 - **Main features:** CSV file uploader, natural-language query box, Pandas DataFrame agent execution, and output parsing error recovery.
@@ -385,23 +391,23 @@ streamlit run app.py
 
 ### Project 8 — YouTube Script Writing Tool
 
-- **Folder:** [`PROJECT 8/`](./PROJECT%208/) | [Project README](./PROJECT%208/README.md)
+- **Folder:** [`PROJECT 08/`](./PROJECT%2008/) | [Project README](./PROJECT%2008/README.md)
 - **Objective:** Generate a catchy YouTube video title and structured video script based on a topic, target length, creativity level, and live web search context.
 - **Problem it solves:** Combines LLM creativity with up-to-date external information fetched via DuckDuckGo search.
 - **Main features:** Sidebar API key input, creativity slider (`0.0` to `1.0`), target video duration input, LCEL chained generation (`prompt | llm | StrOutputParser()`), and an expandable panel displaying raw DuckDuckGo search results.
 - **Technologies:** Python, Streamlit, `langchain-core`, `langchain-community`, `langchain-google-genai`, `duckduckgo-search`.
 
-![YouTube Script Writing Tool Banner](./PROJECT%208/Youtube%20Script%20Writing%20Tool%20-%20Source%20Code/Youtube.jpg)
+![YouTube Script Writing Tool Banner](./PROJECT%2008/Youtube%20Script%20Writing%20Tool%20-%20Source%20Code/Youtube.jpg)
 
 ### Project 9 — Website Support Chatbot
 
-- **Folder:** [`PROJECT 9/`](./PROJECT%209/) | [Project README](./PROJECT%209/README.md)
+- **Folder:** [`PROJECT 09/`](./PROJECT%2009/) | [Project README](./PROJECT%2009/README.md)
 - **Objective:** Crawl pages from a target website sitemap, store their chunked embeddings in Pinecone, and retrieve relevant passages and source links for user questions.
 - **Problem it solves:** Provides a practical blueprint for grounding website support search on fresh site content without training a custom model.
 - **Main features:** Configurable target URL and index name in `constants.py`, sitemap loading with a demo cap (`limit=5`), `RecursiveCharacterTextSplitter` (`chunk_size=1000`, `chunk_overlap=200`), 384-dim `all-MiniLM-L6-v2` Hugging Face embeddings, automatic Pinecone serverless index creation (`aws` / `us-east-1` / `cosine`), and a slider controlling the number of returned results (`1`–`5`).
 - **Technologies:** Python, Streamlit, `langchain`, `langchain-community`, `langchain-huggingface`, `langchain-pinecone`, `langchain-text-splitters`, `pinecone`, `sentence-transformers`, `nest-asyncio`, `lxml`, `beautifulsoup4`.
 
-![Support Chatbot for Website Diagram](./PROJECT%209/Support%20Chat%20Bot%20For%20Your%20Website%20-%20%20Project%209/Support%20Chat%20Bot%20For%20Website.PNG)
+![Support Chatbot for Website Diagram](./PROJECT%2009/Support%20Chat%20Bot%20For%20Your%20Website%20-%20%20Project%209/Support%20Chat%20Bot%20For%20Website.PNG)
 
 ---
 

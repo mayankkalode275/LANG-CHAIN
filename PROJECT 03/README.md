@@ -10,7 +10,7 @@ A semantic similarity search app that loads words from `myData.csv`, embeds them
 - `Let's build Similar Words Finder Application/.env.example` — Safe environment variable template.
 - `Text Embeddings Intro.ipynb` — Notebook comparing OpenAI and Hugging Face (`all-MiniLM-L6-v2`) text embeddings.
 
-See also `../PROJECT 3 SUB/Embeddings Example using Python/` for an extra notebook (`Text Embeddings Example.ipynb`) demonstrating cached embeddings and cosine similarity.
+See also `./PROJECT 3 SUB/Embeddings Example using Python/` for an extra notebook (`Text Embeddings Example.ipynb`) demonstrating cached embeddings and cosine similarity.
 
 ## Setup & Run
 
